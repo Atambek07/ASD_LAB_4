@@ -1,0 +1,36 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swp.p
+*.bak
+*.pre-boundary
+
+# Office lock files
+.~lock.*#
+.~*
+~$*
+
+# Build output
+*.exe
+*.o
+*.obj
+*.out
+*.ilk
+*.pdb
+*_asan
+build/
+cmake-build-*/
+.vscode/*
+!.vscode/tasks.json
+.idea/
+
+# Python helpers / virtualenvs
+.venv/
+venv/
+__pycache__/
+
+# Compiled binaries
+/dynamic_queue
+/selfstudy_queues
+/static_queue
